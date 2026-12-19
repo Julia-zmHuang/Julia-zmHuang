@@ -12,6 +12,13 @@ How well do AI agents remember information across long sequences of interactions
 
 RoboClock tests how robots handle tasks with timing constraints. I helped design dual-arm manipulation scenarios in NVIDIA Isaac Sim and defined success criteria for tasks where one event starts the clock for the next.
 
+## Selected Projects
+
+### [Tumor volume sensitivity analysis](https://github.com/Julia-zmHuang/tumor-volume-sensitivity-analysis) · R
+
+How much can one observation change a result? I revisited a simulated dataset of 128 mice and compared three scenarios for handling outliers. Removing one observation reversed the mean difference between groups, while the ordering of the medians stayed the same.
+
 ## Research interests
 
 I'm interested in machine learning for biological discovery, especially how to combine different types of molecular data and build disease prediction models that generalize across populations.
+
